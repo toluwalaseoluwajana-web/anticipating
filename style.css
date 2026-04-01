@@ -1,0 +1,293 @@
+body{
+    height: 100vh;
+    
+    align-items: center;
+    justify-content: center;
+}
+
+
+.hero{
+    width: 100%;
+    height: 100vh;
+    background-image: url(/images/picx.jpg);
+    background-position: center;
+    background-size: cover;
+    align-items: center;
+}
+nav{
+    display: flex;
+}
+nav ul{
+display: flex;
+justify-content: center;
+align-items: center;
+list-style: none;
+padding: 20px 25px;
+}
+
+ 
+.logo{
+    color: sienna;
+    font-size: 34px;
+    letter-spacing: 1px;
+    cursor: pointer;
+}
+
+nav ul li{
+    list-style-type: none;
+    display: inline-block;
+    padding: 10px 25px;
+}
+nav ul li a{
+    color: rgb(205, 233, 255);
+    text-decoration: none;
+    font-weight: 500;
+    text-transform: capitalize;
+    font-size: 23.5px;
+    
+    
+}
+nav ul li a:hover{
+    color: crimson;
+    transition: 4s;
+}
+.btn{
+    background-color: #f9004f; 
+    color: white;
+    text-decoration: none;
+    border: 2px solid transparent;
+    font-weight: 800;
+    padding: 10px 25px;
+    text-align: center;
+    border-radius: 32px;
+    transition: .4s;
+    
+}
+.btn:hover{
+    transform: scale(1.2);
+    background-color: teal;
+    cursor: pointer;
+
+}
+.content{
+    position: absolute;
+    top: 50%;
+    left: 8%;
+    transform: translateY(-30%);
+}
+h1{
+    color: tan;
+    margin: 0px  ;
+    font-size: 75px;
+}
+h3{
+    color: rgb(110, 58, 58);
+    font-size: 25px;
+    margin-bottom: 50px;
+}
+h4{
+    color: black;
+    letter-spacing: 2px;
+    font-size: 26px;
+}
+.newsletter form{
+  width: 380px;
+  max-width: 100%;
+  position: relative;
+}
+.newsletter form input{
+    display: inline-block;
+    padding: 14px 50px 14px;
+    width: 50%;
+    border: 6px solid #f467;
+    border-radius: 15px;
+    outline: none;
+}
+span{
+    color: palevioletred;
+}
+
+*/-------about us------/
+
+.about{
+    margin-top: 70px;
+    background-color: bisque;
+    padding: 100px 0px;
+    width: 100%;
+}
+.about img{
+    height: auto;
+    width: 430px;
+}
+.class-text{
+    width: 550px;
+}
+.main{
+ max-width: 95%;
+ align-items: center;
+ margin: 0 auto;
+ justify-content: space-between;
+ display: flex;
+}
+.class-text h2{
+    color: rosybrown;
+    font-size: 70px;
+    text-transform: capitalize;
+    margin-bottom: 20px;
+}
+.class-text h5{
+    letter-spacing: 2px;
+    color: coral;
+    font-size: 26px;
+}
+.class-text p{
+    color: #f45601;
+    letter-spacing: 0px;
+    line-height: 20px;
+    font-size: 20px;
+    margin-bottom: 45px;
+}
+
+.service{
+background: #101010;
+width: 100%;
+padding: 10px 0;
+}
+.title h2{
+    color: aqua;
+    font-size: 71px;
+    width: 1030px;
+    margin: 30px auto;
+    text-align: center;
+
+}
+.card{
+    text-align: center;
+    padding: 20px 25px;
+    background: silver;
+}
+.card i{
+    font-size: 50px;
+    text-align: center;
+    margin: 25px 0;
+}
+.card h5{
+    font-size: 35px;
+    color: aquamarine;
+
+}
+.bra{
+    margin: 40px;
+}
+.bra p{
+    font-size: 20px;
+    color: black;
+}
+.card .btn{
+    background-color: #00f999; 
+    color: white;
+    text-decoration: none;
+    border: 2px solid transparent;
+    font-weight: 800;
+    padding: 9px 25px;
+    text-align: center;
+    border-radius: 32px;
+    transition: .4s;
+    
+} 
+.card .btn:hover{
+    cursor: pointer;
+    background-color: #f45601;
+    border: 2px solid;
+}
+
+
+
+
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    
+}
+.contact-me{
+width: 100%;
+height: 290px;
+background: #1919;
+padding: 100px 130px;
+align-content: center;
+text-align: center;
+
+
+
+}
+.contact-me p{
+    color: wheat;
+    font-size: 34px;
+    font-weight: 300;
+    margin-bottom: 25px;
+    align-content: center;
+}
+.contact-me .btn-three{
+  background-color: #f9004f; 
+    color: white;
+    text-decoration: none;
+    border: 2px solid transparent;
+    font-weight: 800;
+    padding: 10px 25px;
+    text-align: center;
+    border-radius: 32px;
+    transition: .3s;
+       
+}
+.contact-me .btn-three:hover{
+    transform: scale(1.3);
+    background-color: teal;
+    cursor: pointer;
+    
+}
+footer{
+    position: relative;
+    width: 100%;
+    height: 300px;
+    background: lightgrey;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+footer p:nth-child(1){
+    font-size: 29px;
+    color: whitesmoke;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+footer p:nth-child(2){
+    color: #101010;
+    font-size: 17px;
+    font-weight: 500;
+    text-align:center;
+    line-height: 26px;
+}
+.socials{
+    display: flex;
+}
+.socials a{
+    height: 45px;
+    width: 35px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 20px;
+}
+.socials a:hover{
+   transform: scale(1.3);
+    transition: .4s;
+}
+.end{
+    position: relative;
+    color: brown;
+    text-decoration:underline;
+    font-size: 15px;
+    
+}
